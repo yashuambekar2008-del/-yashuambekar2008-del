@@ -75,3 +75,6 @@
 <img width="75%" src="https://streak-stats.demolab.com?user=yashuambekar2008-del&theme=dark&background=0D1117&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0&border=EF93C4" />
 
 </div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/yashuambekar2008-del/-yashuambekar2008-del/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
+</p>
