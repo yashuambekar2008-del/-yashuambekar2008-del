@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="banner.png" width="100%" />
+
+<br/>
+
 # Hey there, I'm Yashita Ambekar ♡
 
 ### 🎀 Student • Developer • Dreamer
