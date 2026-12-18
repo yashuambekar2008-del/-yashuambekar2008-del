@@ -60,3 +60,18 @@
 <img src="https://skillicons.dev/icons?i=linux,arduino,figma,markdown&theme=dark" />
 
 </div>
+---
+
+<div align="center">
+
+## 🌷 GitHub Statistics
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yashuambekar2008-del&show_icons=true&theme=radical&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117&border_color=EF93C4&hide_border=false" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashuambekar2008-del&layout=compact&theme=radical&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117&border_color=EF93C4" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=yashuambekar2008-del&theme=dark&background=0D1117&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0&border=EF93C4" />
+
+</div>
