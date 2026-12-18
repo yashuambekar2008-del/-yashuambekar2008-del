@@ -95,3 +95,12 @@
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=yashuambekar2008-del&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" width="100%"/>
 </p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=120&section=footer"/>
+</p>
+
+<h3 align="center">💗 Thanks for visiting my profile! 💗</h3>
+
+<p align="center">
+  <i>Dream big. Build fearlessly. Keep growing.</i>
+</p>
