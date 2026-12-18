@@ -45,3 +45,18 @@
 </td>
 </tr>
 </table>
+---
+
+<div align="center">
+
+## 💻 My Tech Stack
+
+### Languages & Tools
+
+<img src="https://skillicons.dev/icons?i=python,cpp,java,html,css,js,mysql,git,github,vscode&theme=dark" />
+
+### Currently Exploring
+
+<img src="https://skillicons.dev/icons?i=linux,arduino,figma,markdown&theme=dark" />
+
+</div>
