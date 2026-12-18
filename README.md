@@ -78,3 +78,13 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/yashuambekar2008-del/-yashuambekar2008-del/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
 </p>
+---
+
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<p align="center">
+  <img width="49%"
+  src="https://github-readme-stats.vercel.app/api?username=yashuambekar2008-del&show_icons=true&theme=radical&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117"/>
+  <img width="49%"
+  src="https://streak-stats.demolab.com?user=yashuambekar2008-del&theme=radical&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0"/>
+</p>
