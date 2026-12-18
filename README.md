@@ -13,3 +13,35 @@
 ✨ Learning something new every day ✨
 
 </div>
+---
+
+<div align="center">
+
+## 🎀 About Me
+
+</div>
+
+<table>
+<tr>
+<td width="65%">
+
+### Hi, I'm Yashita! ♡
+
+- 🎓 Second-year ENTC Engineering student at VIT Pune.
+- 💻 Exploring software development and programming.
+- 🌱 Learning Python, C++, Java and Data Structures.
+- 🚀 Building projects and exploring new technologies.
+- 🌍 Learning German and Japanese.
+- ✨ Interested in software engineering, electronics and innovation.
+- 💗 Always curious, always learning!
+
+**My motto:** Dream big, build fearlessly, and keep growing!
+
+</td>
+<td width="35%" align="center">
+
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnVtMHR5bTh2YWFuN3A2a2R4MTR1cG9rY2JtZ3RzZ2w0aG9rYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/13HgwGsXF0aiGY/giphy.gif" width="180"/>
+
+</td>
+</tr>
+</table>
